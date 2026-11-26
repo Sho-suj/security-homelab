@@ -1,0 +1,15 @@
+# secrets
+.env
+*.key
+*.pem
+id_*
+
+# never commit payloads or malware
+*.exe
+*.dll
+payloads/
+samples/
+
+# misc
+*.log
+.DS_Store
