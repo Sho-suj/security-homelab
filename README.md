@@ -52,6 +52,7 @@ My coursework covers the theory, but I have no hands-on projects to show. This l
 - [ ] Automatic security updates (`unattended-upgrades`)
 - [ ] Lid-close does not suspend (`HandleLidSwitch=ignore`)
 - [ ] Run Lynis and record the score **before and after** hardening: `TODO`
+- [ ] Intrusion prevention (`fail2ban` or CrowdSec)
 
 ### 4. Base services
 - [ ] Docker from the official Docker apt repository
@@ -88,8 +89,8 @@ Each project gets its own folder with a README covering **goal, scope, setup, me
 
 | Date | What I did | What I learned |
 |---|---|---|
-| `YYYY-MM-DD` | Planned the lab, chose Debian 13 | `TODO` |
-| | | |
+| 2026-11-26 | Configured Git + SSH auth, expanded .gitignore, scaffolded project folders | How SSH keys and
+    .gitignore patterns prevent credential and artifact leaks |
 
 ## Tools
 
